@@ -1,0 +1,6 @@
+{
+  "name": "Borsa AI - Yapay Zeka Analiz, AL/BEKLE/SAT Sinyal ve Soru-Cevap Platformu",
+  "description": "BIST, Kripto ve küresel piyasalar için yapay zeka destekli teknik/temel analiz, AL, BEKLE, SAT sinyalleri ve sayfa altı AI soru-cevap asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
